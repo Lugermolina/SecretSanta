@@ -1,0 +1,14 @@
+# Private data
+participants.csv
+history.json
+pending.dat
+
+# Pictures
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Python
+__pycache__/
+*.pyc
